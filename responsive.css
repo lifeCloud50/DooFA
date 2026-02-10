@@ -1,0 +1,155 @@
+@media (max-width:1028px){
+    aside{
+        display: none;
+    }
+}
+
+@media (max-width:890px) {
+    .main-content{
+        margin-left: 4rem;
+        padding: 20px;
+        width: 90%;
+        
+    }
+    .suggestions-card{
+        display: none;
+    }
+    .posts-feed{
+        width: 100%;
+    }
+}
+    .post-input{
+        display: flex;
+        align-items: center;
+    }
+    .post-content-in{
+        border: none;
+        width: 60%;
+        height: 30px;
+    }
+    .post-profile-pic{
+        width: 50px;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+@media (max-width: 768px){
+    .grou{
+        display: none;
+    }
+    .main-content{
+        margin-left: 0px;
+        overflow-x: hidden;
+        width: 1000px;
+    }
+    .post-input{
+        display: flex;
+        align-items: center;
+    }
+    .post-content-in{
+        border: none;
+        width: 60%;
+        height: 30px;
+    }
+    .post-profile-pic{
+        width: 50px;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+    }
+    .header-logo{
+        padding: 10px;
+        overflow: hidden;
+        height: 60px;
+    }
+
+    img{
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+    }
+    .header ul{
+        padding: 8px 0;
+    }
+
+    .header-nav{
+        width: 100%;
+        background-color: rgb(0, 0, 0);
+        position: fixed;
+        bottom: 0;
+        left: 0;
+    }
+    .sidebar-links{
+        padding: 10px 0;
+    }
+    .sidebar-link{
+        background-color: transparent;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+    }
+    .nav-item{
+        left: 0;
+        gap: 1em;
+    }
+    .header-logo img{
+        max-width: 500px;
+    }
+    .header-logo span{
+        display: none;
+    }
+    .search-input{
+        display: none;
+    }
+    .nav-link{
+        max-width: 20px;
+    }
+    .search-container i{
+        display: block;
+
+    }
+            .post-image {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            /* max-height: 500px; */
+            object-fit: cover;
+            overflow: hidden;
+        }
+        .post-image img{
+            max-width: 100%;
+        }
+
+    .sidebar-link:hover, .sidebar-link.active {
+        color: var(--primary);
+        padding: 10px;
+        background-color: transparent;
+        border: none;
+    }
+    .right-sidebar{
+        position: absolute;
+        right: 5px;
+        display: none;
+        top: 110px;
+        width: 0;
+    }
+    .profile-card{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .posts-section{
+        width: 100%;
+    }
+    .edit-btn{
+        width: 310px;
+    }
+
+}
